@@ -1,0 +1,10 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mindora",
+  "main": "server.js",
+  "compatibility_date": "2026-12-27",
+  "assets": {
+    "directory": "./publik"
+  }
+}
